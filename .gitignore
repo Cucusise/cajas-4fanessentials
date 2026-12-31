@@ -1,0 +1,9 @@
+# Archivos que no se suben
+old/
+*.zip
+
+# Sistema y editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
